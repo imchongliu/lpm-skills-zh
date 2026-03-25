@@ -1,0 +1,9 @@
+{
+  "name": "lpm-skills-zh",
+  "version": "1.0.0",
+  "description": "14项技能，编码法律项目管理方法论——涵盖LPM全生命周期的运营层，从事务启动到执行、财务管理、团队协调和结项。适用于任何业务领域，兼容所有法律事务类型。",
+  "author": "Scott Margetts / LegalOps Consulting Limited（中文版翻译）",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/legalopsconsulting/lpm-skills",
+  "contact": "https://www.linkedin.com/in/scottmargetts/"
+}
